@@ -2,16 +2,22 @@ import { Lock } from "lucide-react";
 
 const HERO_IMG =
   "https://customer-assets.emergentagent.com/job_1191087c-b054-4efe-aa2b-502e68e4d8fe/artifacts/xbw8xivj_179c687d-a660-49f1-9333-4318faa29798.png";
+const NEKO_SAMURAI =
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/xddp8fpv_cbc470d0-39a1-465b-bee4-7e806d301e0c.png";
+const NEKO_SHINOBI =
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/17yq1n7h_561c5b20-0cf3-4f1d-94a2-477fea8da46e.png";
+const NEKO_RONIN =
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/nhvt54z7_5dbe968f-f3a5-4843-b6be-6dfa937936cd.png";
 
 const cards = [
-  { id: "001", name: "Tsukimi", rarity: "Legendary", kanji: "月見", revealed: true },
-  { id: "002", name: "—", rarity: "Mythic", kanji: "謎" },
-  { id: "003", name: "—", rarity: "Rare", kanji: "謎" },
-  { id: "004", name: "—", rarity: "Epic", kanji: "謎" },
+  { id: "001", name: "Tsukimi", rarity: "Legendary", kanji: "暗", img: HERO_IMG },
+  { id: "002", name: "Hanzō", rarity: "Mythic", kanji: "侍", img: NEKO_SAMURAI },
+  { id: "003", name: "Yami", rarity: "Legendary", kanji: "忍", img: NEKO_SHINOBI },
+  { id: "004", name: "Rōnin", rarity: "Epic", kanji: "浪", img: NEKO_RONIN },
   { id: "005", name: "—", rarity: "Rare", kanji: "謎" },
-  { id: "006", name: "—", rarity: "Common", kanji: "謎" },
-  { id: "007", name: "—", rarity: "Epic", kanji: "謎" },
-  { id: "008", name: "—", rarity: "Rare", kanji: "謎" },
+  { id: "006", name: "—", rarity: "Epic", kanji: "謎" },
+  { id: "007", name: "—", rarity: "Rare", kanji: "謎" },
+  { id: "008", name: "—", rarity: "Common", kanji: "謎" },
 ];
 
 function RarityTag({ rarity }) {
@@ -66,7 +72,6 @@ export default function Collection() {
               className="group relative aspect-[9/13] bg-[#0a0612] border border-white/10 hover:border-[#D4AF37]/50 transition-all duration-500 overflow-hidden"
               style={{ animation: `fade-up 0.9s ${i * 0.05}s both ease-out` }}
             >
-              {/* Top tag bar */}
               <div className="absolute top-3 left-3 right-3 flex items-center justify-between z-10">
                 <span className="font-mono text-[10px] text-[#A09BAC]">
                   #{c.id}
@@ -74,12 +79,11 @@ export default function Collection() {
                 <RarityTag rarity={c.rarity} />
               </div>
 
-              {/* Body */}
-              {c.revealed ? (
+              {c.img ? (
                 <div className="absolute inset-0">
                   <div
                     className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-[1200ms]"
-                    style={{ backgroundImage: `url(${HERO_IMG})` }}
+                    style={{ backgroundImage: `url(${c.img})` }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#050208] via-transparent to-transparent" />
                 </div>
@@ -92,7 +96,6 @@ export default function Collection() {
                 </div>
               )}
 
-              {/* Footer */}
               <div className="absolute bottom-0 left-0 right-0 p-4 z-10 flex items-end justify-between">
                 <div>
                   <div className="text-[9px] uppercase tracking-[0.3em] text-[#A09BAC]">
@@ -102,7 +105,7 @@ export default function Collection() {
                     {c.name}
                   </div>
                 </div>
-                {!c.revealed && (
+                {!c.img && (
                   <Lock
                     size={14}
                     strokeWidth={1.4}
