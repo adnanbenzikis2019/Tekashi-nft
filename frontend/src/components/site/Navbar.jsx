@@ -1,12 +1,11 @@
 import { useEffect, useState } from "react";
-import { Twitter, MessageCircle, ShoppingBag, Menu, X } from "lucide-react";
+import { Twitter, MessageCircle, ShoppingBag, Menu, X, Lock } from "lucide-react";
 
 const links = [
   { label: "About", id: "about" },
   { label: "Collection", id: "collection" },
   { label: "Mint", id: "mint" },
   { label: "Roadmap", id: "roadmap" },
-  { label: "Clan", id: "team" },
   { label: "FAQ", id: "faq" },
 ];
 
@@ -62,12 +61,19 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden lg:flex items-center gap-5">
-          <a href="#" data-testid="nav-twitter" className="text-[#A09BAC] hover:text-[#9F7AEA] transition-colors" aria-label="Twitter">
+          <a href="https://x.com/kageneko_nft" target="_blank" rel="noopener noreferrer" data-testid="nav-twitter" className="text-[#A09BAC] hover:text-[#9F7AEA] transition-colors" aria-label="Twitter">
             <Twitter size={16} strokeWidth={1.4} />
           </a>
-          <a href="#" data-testid="nav-discord" className="text-[#A09BAC] hover:text-[#9F7AEA] transition-colors" aria-label="Discord">
+          <button
+            type="button"
+            data-testid="nav-discord"
+            title="Discord — Holders only"
+            className="relative text-[#A09BAC] hover:text-[#D4AF37] transition-colors cursor-not-allowed"
+            aria-label="Discord (Holders only)"
+          >
             <MessageCircle size={16} strokeWidth={1.4} />
-          </a>
+            <Lock size={8} strokeWidth={2} className="absolute -bottom-1 -right-1 text-[#D4AF37]" />
+          </button>
           <a href="#" data-testid="nav-opensea" className="text-[#A09BAC] hover:text-[#D4AF37] transition-colors" aria-label="OpenSea">
             <ShoppingBag size={16} strokeWidth={1.4} />
           </a>

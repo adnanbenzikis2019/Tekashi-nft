@@ -1,4 +1,4 @@
-import { Twitter, MessageCircle, ShoppingBag } from "lucide-react";
+import { Twitter, MessageCircle, ShoppingBag, Lock } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -20,12 +20,19 @@ export default function Footer() {
               reborn on Ethereum.
             </p>
             <div className="mt-8 flex items-center gap-5">
-              <a href="#" data-testid="footer-twitter" className="text-[#A09BAC] hover:text-[#9F7AEA] transition-colors" aria-label="Twitter">
+              <a href="https://x.com/kageneko_nft" target="_blank" rel="noopener noreferrer" data-testid="footer-twitter" className="text-[#A09BAC] hover:text-[#9F7AEA] transition-colors" aria-label="Twitter">
                 <Twitter size={18} strokeWidth={1.4} />
               </a>
-              <a href="#" data-testid="footer-discord" className="text-[#A09BAC] hover:text-[#9F7AEA] transition-colors" aria-label="Discord">
+              <button
+                type="button"
+                data-testid="footer-discord"
+                title="Discord — Holders only"
+                className="relative text-[#A09BAC] hover:text-[#D4AF37] transition-colors cursor-not-allowed"
+                aria-label="Discord (Holders only)"
+              >
                 <MessageCircle size={18} strokeWidth={1.4} />
-              </a>
+                <Lock size={10} strokeWidth={2} className="absolute -bottom-1 -right-1 text-[#D4AF37]" />
+              </button>
               <a href="#" data-testid="footer-opensea" className="text-[#A09BAC] hover:text-[#D4AF37] transition-colors" aria-label="OpenSea">
                 <ShoppingBag size={18} strokeWidth={1.4} />
               </a>
@@ -40,7 +47,7 @@ export default function Footer() {
               <li><a href="#about" className="hover:text-[#F9F6F0] transition-colors">Lore</a></li>
               <li><a href="#collection" className="hover:text-[#F9F6F0] transition-colors">Collection</a></li>
               <li><a href="#roadmap" className="hover:text-[#F9F6F0] transition-colors">Roadmap</a></li>
-              <li><a href="#team" className="hover:text-[#F9F6F0] transition-colors">The Four</a></li>
+              <li><a href="#faq" className="hover:text-[#F9F6F0] transition-colors">FAQ</a></li>
             </ul>
           </div>
 
@@ -49,8 +56,8 @@ export default function Footer() {
               Shrines
             </div>
             <ul className="space-y-3 text-sm text-[#A09BAC]">
-              <li><a href="#" className="hover:text-[#F9F6F0] transition-colors">Twitter / X</a></li>
-              <li><a href="#" className="hover:text-[#F9F6F0] transition-colors">Discord</a></li>
+              <li><a href="https://x.com/kageneko_nft" target="_blank" rel="noopener noreferrer" className="hover:text-[#F9F6F0] transition-colors">Twitter / X</a></li>
+              <li><span className="text-[#4B455C] flex items-center gap-2">Discord <span className="text-[9px] uppercase tracking-[0.3em] text-[#D4AF37]/80">Holders only</span></span></li>
               <li><a href="#" className="hover:text-[#F9F6F0] transition-colors">OpenSea</a></li>
               <li><a href="#" className="hover:text-[#F9F6F0] transition-colors">Etherscan</a></li>
             </ul>

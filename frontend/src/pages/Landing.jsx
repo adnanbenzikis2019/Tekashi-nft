@@ -5,7 +5,6 @@ import About from "@/components/site/About";
 import Collection from "@/components/site/Collection";
 import Mint from "@/components/site/Mint";
 import Roadmap from "@/components/site/Roadmap";
-import Team from "@/components/site/Team";
 import FAQ from "@/components/site/FAQ";
 import Footer from "@/components/site/Footer";
 import Petals from "@/components/site/Petals";
@@ -24,7 +23,6 @@ export default function Landing() {
       <Collection />
       <Mint />
       <Roadmap />
-      <Team />
       <FAQ />
       <Footer />
     </main>
