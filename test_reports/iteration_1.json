@@ -1,0 +1,46 @@
+{
+  "summary": "Full e2e testing of KAGE NEKO NFT landing page. Backend (6/6 tests passing) and frontend (all key flows working) verified. Two minor issues found: mint date is in the past causing countdown to display 00s, and invalid email validation falls back to browser native HTML5 validation instead of showing sonner error toast.",
+  "backend_issues": {
+    "critical": [],
+    "minor": [
+      {"endpoint": "/api/mint/stats", "issue": "mint_date_iso='2026-04-08T20:00:00Z' is in the past (current date 2026-05-13). Frontend countdown clamps to 00 days/00 hours/00 min/00 sec and does not tick. Update to a future date or have it clamp visibly to 'LIVE' state."}
+    ]
+  },
+  "frontend_issues": {
+    "ui_bugs": [
+      {"component": "Mint countdown", "issue": "Countdown timer displays 00/00/00/00 and does not tick because backend mint_date_iso is already in the past (2026-04-08 vs current 2026-05-13). UI logic works; data is stale.", "selector": "[data-testid='cd-sec']", "priority": "MEDIUM"},
+      {"component": "Mint waitlist form", "issue": "Submitting an invalid email triggers the browser's native HTML5 validation popup ('Please include an @ ...') instead of a sonner error toast. Form has input type='email' required and no noValidate, so JS handler never runs. Requirement asked for an error toast.", "selector": "[data-testid='waitlist-email-input']", "priority": "LOW"},
+      {"component": "Mint waitlist success", "issue": "Sonner success toast 'You are sealed into the clan ledger.' is rendered twice on a single submit (likely React.StrictMode double-invoke in dev, or duplicate toast() call). Functional, but visually doubled.", "selector": "[data-sonner-toast]", "priority": "LOW"}
+    ],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_report_links": [
+    "/app/backend/tests/backend_test.py",
+    "/app/test_reports/pytest/pytest_results.xml"
+  ],
+  "action_items": [
+    "Update mint_date_iso in /app/backend/server.py (mint_stats) to a future date so the countdown ticks (or render a 'LIVE/MINTING' state when in the past).",
+    "Optionally add noValidate to the waitlist form and handle invalid email in JS to surface a sonner error toast (matches spec).",
+    "Investigate why success sonner toast appears twice on one submit (deduplicate or guard against double dispatch)."
+  ],
+  "critical_code_review_comments": [
+    "server.py /api/waitlist normalizes email via payload.email.lower() — correct, idempotency confirmed working.",
+    "_id is correctly excluded via projection ({\"_id\": 0}) — good.",
+    "Backend uses env vars for MONGO_URL/DB_NAME, no hardcoding — good.",
+    "All listed data-testids are present (hero, nav, cd-*, mint-coming-soon-btn, waitlist-*, nft-card-001..008, roadmap-phase-I..IV, faq-item-0).",
+    "Hero artwork loads from customer-assets URL via CSS background-image (no <img> tag, but renders correctly).",
+    "Static mint stats hard-coded inside the route handler — fine for MVP; consider externalizing to env/config if values must change without redeploy."
+  ],
+  "updated_files": [
+    "/app/backend/tests/backend_test.py"
+  ],
+  "success_rate": {"backend": "100%", "frontend": "~92%"},
+  "test_credentials": "None required",
+  "seed_data_creation": "Several TEST_ prefixed emails inserted into waitlist collection during tests (idempotency verified). Status_checks collection received TEST_ entries.",
+  "retest_needed": false,
+  "should_main_agent_self_test": true,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Backend tests live in /app/backend/tests/backend_test.py — run with `python -m pytest backend/tests/backend_test.py -v`. All 6 passing. Frontend page route is '/', uses dark theme. Hero artwork is a CSS background-image so img count = 0 is expected. Mint date is in the past, causing countdown to read 00s — not a UI bug, it's a data freshness issue in /api/mint/stats.",
+  "rca of the issue": "Countdown stuck at 00: backend returns mint_date_iso='2026-04-08T20:00:00Z' which precedes the current system date (2026-05-13). The Mint.jsx countdown computes max(0, diff) per tick so all units pin to 00 and the timer appears frozen. Fix: bump mint_date_iso to a future timestamp (e.g., '2026-09-08T20:00:00Z') in server.py mint_stats(). Native HTML5 popup on invalid email: <form> lacks noValidate and input is type='email' required, so browser blocks submit before React handler fires; add noValidate + manual regex check that calls toast.error() to honor the spec."
+}
