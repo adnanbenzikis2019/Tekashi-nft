@@ -17,7 +17,7 @@ function App() {
         toastOptions={{
           style: {
             background: "#0a0612",
-            border: "1px solid rgba(159,122,234,0.3)",
+            border: "1px solid rgba(239,68,68,0.3)",
             color: "#F9F6F0",
             fontFamily: "Manrope, sans-serif",
             borderRadius: "2px",

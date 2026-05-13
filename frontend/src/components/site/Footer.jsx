@@ -20,7 +20,7 @@ export default function Footer() {
               reborn on Ethereum.
             </p>
             <div className="mt-8 flex items-center gap-5">
-              <a href="https://x.com/kageneko_nft" target="_blank" rel="noopener noreferrer" data-testid="footer-twitter" className="text-[#A09BAC] hover:text-[#9F7AEA] transition-colors" aria-label="Twitter">
+              <a href="https://x.com/kageneko_nft" target="_blank" rel="noopener noreferrer" data-testid="footer-twitter" className="text-[#A09BAC] hover:text-[#EF4444] transition-colors" aria-label="Twitter">
                 <Twitter size={18} strokeWidth={1.4} />
               </a>
               <button
@@ -72,7 +72,7 @@ export default function Footer() {
               <br />
               <span className="text-[#F9F6F0] tracking-wider">0x000...kage</span>
             </div>
-            <div className="font-jp text-[#9F7AEA]/40 text-3xl mt-6 tracking-[0.4em]">
+            <div className="font-jp text-[#EF4444]/40 text-3xl mt-6 tracking-[0.4em]">
               影猫
             </div>
           </div>

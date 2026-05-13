@@ -15,7 +15,7 @@ export default function About() {
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-light leading-[1.05] text-[#F9F6F0]">
             The shadow
             <br />
-            <span className="italic text-[#9F7AEA]">remembers.</span>
+            <span className="italic text-[#EF4444]">remembers.</span>
           </h2>
           <div className="mt-8 font-jp text-[#D4AF37]/70 text-xs tracking-[0.5em]">
             影 · 猫 · 一族
@@ -58,7 +58,7 @@ export default function About() {
               },
             ].map((b) => (
               <div key={b.k}>
-                <div className="font-jp text-[#9F7AEA]/70 text-sm mb-3">{b.jp}</div>
+                <div className="font-jp text-[#EF4444]/70 text-sm mb-3">{b.jp}</div>
                 <div className="text-[10px] uppercase tracking-[0.32em] text-[#A09BAC] mb-2">
                   {b.k}
                 </div>

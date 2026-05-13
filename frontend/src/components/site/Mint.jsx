@@ -24,7 +24,7 @@ function useCountdown(targetIso) {
 function Cell({ value, label, testid }) {
   return (
     <div
-      className="flex-1 min-w-[68px] md:min-w-[110px] border border-white/10 bg-[#0a0612] px-3 py-5 md:px-6 md:py-8 text-center hover:border-[#9F7AEA]/40 transition-colors"
+      className="flex-1 min-w-[68px] md:min-w-[110px] border border-white/10 bg-[#0a0612] px-3 py-5 md:px-6 md:py-8 text-center hover:border-[#EF4444]/40 transition-colors"
       data-testid={testid}
     >
       <div className="font-mono text-3xl md:text-5xl text-[#F9F6F0] tabular-nums">
@@ -98,7 +98,7 @@ export default function Mint() {
             <h2 className="font-display text-5xl md:text-6xl font-light leading-[1.05] text-[#F9F6F0]">
               When the moon
               <br />
-              <span className="italic text-[#9F7AEA]">turns full.</span>
+              <span className="italic text-[#EF4444]">turns full.</span>
             </h2>
 
             <div className="mt-10 space-y-5">
@@ -126,13 +126,13 @@ export default function Mint() {
           <div className="col-span-12 md:col-span-8 relative">
             <div className="relative border border-white/10 bg-[#050208] p-8 md:p-14 overflow-hidden glow-pulse">
               {/* corner glows */}
-              <div className="absolute -top-24 -right-24 w-72 h-72 bg-[#9F7AEA] rounded-full blur-[140px] opacity-15 pointer-events-none" />
+              <div className="absolute -top-24 -right-24 w-72 h-72 bg-[#EF4444] rounded-full blur-[140px] opacity-15 pointer-events-none" />
               <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-[#D4AF37] rounded-full blur-[140px] opacity-10 pointer-events-none" />
 
               <div className="relative">
                 <div className="flex items-center gap-3 mb-6">
-                  <span className="w-2 h-2 rounded-full bg-[#9F7AEA] animate-pulse" />
-                  <span className="text-[10px] tracking-[0.4em] uppercase text-[#9F7AEA] font-mono">
+                  <span className="w-2 h-2 rounded-full bg-[#EF4444] animate-pulse" />
+                  <span className="text-[10px] tracking-[0.4em] uppercase text-[#EF4444] font-mono">
                     Mint date · TBA
                   </span>
                 </div>
@@ -149,14 +149,14 @@ export default function Mint() {
                     data-testid="mint-coming-soon-btn"
                     disabled
                     aria-disabled="true"
-                    className="px-8 py-4 bg-[#9F7AEA]/15 border border-[#9F7AEA]/40 text-[#9F7AEA] text-[11px] uppercase tracking-[0.4em] cursor-not-allowed"
+                    className="px-8 py-4 bg-[#EF4444]/15 border border-[#EF4444]/40 text-[#EF4444] text-[11px] uppercase tracking-[0.4em] cursor-not-allowed"
                   >
                     Mint · Coming Soon
                   </button>
                   <form
                     onSubmit={submit}
                     noValidate
-                    className="flex-1 flex items-stretch border border-white/15 focus-within:border-[#9F7AEA]/60 transition-colors"
+                    className="flex-1 flex items-stretch border border-white/15 focus-within:border-[#EF4444]/60 transition-colors"
                   >
                     <input
                       data-testid="waitlist-email-input"

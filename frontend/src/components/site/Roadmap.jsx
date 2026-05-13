@@ -45,14 +45,14 @@ export default function Roadmap() {
             <h2 className="font-display text-5xl md:text-7xl font-light leading-[1] text-[#F9F6F0]">
               The path of
               <br />
-              <span className="italic text-[#9F7AEA]">four moons.</span>
+              <span className="italic text-[#EF4444]">four moons.</span>
             </h2>
           </div>
         </div>
 
         <div className="relative">
           {/* center line */}
-          <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-[#6B46C1] via-[#6B46C1]/30 to-transparent" />
+          <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-[#B91C1C] via-[#B91C1C]/30 to-transparent" />
 
           <div className="space-y-16 md:space-y-24">
             {phases.map((p, i) => {
@@ -84,7 +84,7 @@ export default function Roadmap() {
                         left ? "md:justify-end" : ""
                       }`}
                     >
-                      <span className="font-jp text-3xl text-[#9F7AEA]">
+                      <span className="font-jp text-3xl text-[#EF4444]">
                         {p.kanji}
                       </span>
                       <span className="font-mono text-[10px] tracking-[0.4em] uppercase text-[#A09BAC]">

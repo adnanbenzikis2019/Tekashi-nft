@@ -65,7 +65,7 @@ export default function Hero() {
           <h1 className="font-display text-[#F9F6F0] text-6xl md:text-8xl lg:text-[9rem] font-light leading-[0.92] tracking-tight">
             Kage
             <br />
-            <span className="italic text-[#9F7AEA]">Neko.</span>
+            <span className="italic text-[#EF4444]">Neko.</span>
           </h1>
 
           <p className="mt-10 max-w-xl text-[#A09BAC] text-base md:text-lg leading-relaxed font-light">
@@ -78,7 +78,7 @@ export default function Hero() {
             <button
               data-testid="hero-cta-mint"
               onClick={() => scrollTo("mint")}
-              className="group inline-flex items-center gap-3 bg-[#9F7AEA] text-[#050208] px-7 py-4 text-[11px] uppercase tracking-[0.32em] font-semibold hover:bg-[#D4AF37] transition-all duration-500"
+              className="group inline-flex items-center gap-3 bg-[#EF4444] text-[#050208] px-7 py-4 text-[11px] uppercase tracking-[0.32em] font-semibold hover:bg-[#D4AF37] transition-all duration-500"
             >
               Enter the Shadow
               <ArrowDownRight

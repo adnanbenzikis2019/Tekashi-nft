@@ -61,7 +61,7 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden lg:flex items-center gap-5">
-          <a href="https://x.com/kageneko_nft" target="_blank" rel="noopener noreferrer" data-testid="nav-twitter" className="text-[#A09BAC] hover:text-[#9F7AEA] transition-colors" aria-label="Twitter">
+          <a href="https://x.com/kageneko_nft" target="_blank" rel="noopener noreferrer" data-testid="nav-twitter" className="text-[#A09BAC] hover:text-[#EF4444] transition-colors" aria-label="Twitter">
             <Twitter size={16} strokeWidth={1.4} />
           </a>
           <button
@@ -80,7 +80,7 @@ export default function Navbar() {
           <button
             data-testid="nav-connect-wallet"
             onClick={() => scrollTo("mint")}
-            className="ml-2 px-5 py-2.5 border border-[#9F7AEA]/40 text-[11px] uppercase tracking-[0.28em] text-[#F9F6F0] hover:bg-[#9F7AEA]/15 hover:border-[#9F7AEA] transition-all duration-300"
+            className="ml-2 px-5 py-2.5 border border-[#EF4444]/40 text-[11px] uppercase tracking-[0.28em] text-[#F9F6F0] hover:bg-[#EF4444]/15 hover:border-[#EF4444] transition-all duration-300"
           >
             Connect
           </button>
@@ -112,7 +112,7 @@ export default function Navbar() {
             <button
               data-testid="nav-mobile-connect"
               onClick={() => scrollTo("mint")}
-              className="mt-3 px-5 py-3 border border-[#9F7AEA]/40 text-xs uppercase tracking-[0.28em] text-[#F9F6F0]"
+              className="mt-3 px-5 py-3 border border-[#EF4444]/40 text-xs uppercase tracking-[0.28em] text-[#F9F6F0]"
             >
               Connect Wallet
             </button>

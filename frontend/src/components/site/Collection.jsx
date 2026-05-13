@@ -25,7 +25,7 @@ function RarityTag({ rarity }) {
     rarity === "Legendary" || rarity === "Mythic"
       ? "text-[#D4AF37] border-[#D4AF37]/40"
       : rarity === "Epic"
-      ? "text-[#9F7AEA] border-[#9F7AEA]/40"
+      ? "text-[#EF4444] border-[#EF4444]/40"
       : "text-[#A09BAC] border-white/15";
   return (
     <span
@@ -52,7 +52,7 @@ export default function Collection() {
             <h2 className="font-display text-5xl md:text-7xl font-light leading-[1] text-[#F9F6F0]">
               Supply
               <br />
-              <span className="italic text-[#9F7AEA]">to be</span>
+              <span className="italic text-[#EF4444]">to be</span>
               <br />
               announced.
             </h2>
@@ -90,7 +90,7 @@ export default function Collection() {
               ) : (
                 <div className="absolute inset-0 flex flex-col items-center justify-center">
                   <div className="absolute inset-6 enso opacity-30" />
-                  <span className="font-jp text-[#9F7AEA]/30 group-hover:text-[#D4AF37]/60 transition-colors duration-700 text-[7rem] leading-none">
+                  <span className="font-jp text-[#EF4444]/30 group-hover:text-[#D4AF37]/60 transition-colors duration-700 text-[7rem] leading-none">
                     {c.kanji}
                   </span>
                 </div>

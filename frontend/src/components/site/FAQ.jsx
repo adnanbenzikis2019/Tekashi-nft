@@ -44,7 +44,7 @@ export default function FAQ() {
             <h2 className="font-display text-5xl md:text-7xl font-light leading-[1] text-[#F9F6F0]">
               Whispers
               <br />
-              <span className="italic text-[#9F7AEA]">from the gate.</span>
+              <span className="italic text-[#EF4444]">from the gate.</span>
             </h2>
           </div>
         </div>
@@ -67,7 +67,7 @@ export default function FAQ() {
                   <span className="font-mono text-xs text-[#D4AF37] w-10">
                     0{i + 1}
                   </span>
-                  <span className="font-display text-xl md:text-2xl text-[#F9F6F0] group-hover:text-[#9F7AEA] transition-colors duration-300 flex-1">
+                  <span className="font-display text-xl md:text-2xl text-[#F9F6F0] group-hover:text-[#EF4444] transition-colors duration-300 flex-1">
                     {it.q}
                   </span>
                 </div>
