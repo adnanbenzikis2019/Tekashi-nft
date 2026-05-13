@@ -1,9 +1,31 @@
+import { useEffect, useState } from "react";
 import { ArrowDownRight } from "lucide-react";
 
-const HERO_IMG =
-  "https://customer-assets.emergentagent.com/job_1191087c-b054-4efe-aa2b-502e68e4d8fe/artifacts/xbw8xivj_179c687d-a660-49f1-9333-4318faa29798.png";
+const HERO_IMAGES = [
+  "https://customer-assets.emergentagent.com/job_1191087c-b054-4efe-aa2b-502e68e4d8fe/artifacts/xbw8xivj_179c687d-a660-49f1-9333-4318faa29798.png",
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/xddp8fpv_cbc470d0-39a1-465b-bee4-7e806d301e0c.png",
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/17yq1n7h_561c5b20-0cf3-4f1d-94a2-477fea8da46e.png",
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/nhvt54z7_5dbe968f-f3a5-4843-b6be-6dfa937936cd.png",
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/c86i0s4x_2825c785-45af-4569-b66e-721a245aff07.png",
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/eg5cz3bt_85b1ffe0-db82-4feb-8455-6db5cd448a92.png",
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/hqd1c11o_3ebec5c7-c07c-4449-a6ef-d60c9f0f6570.png",
+];
 
 export default function Hero() {
+  const [idx, setIdx] = useState(0);
+
+  useEffect(() => {
+    // Preload
+    HERO_IMAGES.forEach((src) => {
+      const img = new Image();
+      img.src = src;
+    });
+    const t = setInterval(() => {
+      setIdx((i) => (i + 1) % HERO_IMAGES.length);
+    }, 4200);
+    return () => clearInterval(t);
+  }, []);
+
   const scrollTo = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   };
@@ -14,21 +36,33 @@ export default function Hero() {
       data-testid="hero-section"
       className="relative min-h-[100svh] w-full overflow-hidden noise-overlay pt-24"
     >
-      {/* Background art */}
+      {/* Background art slideshow */}
       <div className="absolute inset-0">
         <div
-          className="absolute right-[-6%] top-[2%] w-[78%] md:w-[58%] aspect-square opacity-90"
+          className="absolute right-[-6%] top-[2%] w-[78%] md:w-[58%] aspect-square"
           style={{
-            backgroundImage: `url(${HERO_IMG})`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
             maskImage:
               "radial-gradient(ellipse at 60% 40%, #000 55%, transparent 78%)",
             WebkitMaskImage:
               "radial-gradient(ellipse at 60% 40%, #000 55%, transparent 78%)",
           }}
           aria-hidden="true"
-        />
+        >
+          {HERO_IMAGES.map((src, i) => (
+            <div
+              key={src}
+              data-testid={`hero-slide-${i}`}
+              className="absolute inset-0 bg-cover bg-center transition-opacity duration-[1600ms] ease-in-out"
+              style={{
+                backgroundImage: `url(${src})`,
+                opacity: i === idx ? 0.95 : 0,
+                transform: i === idx ? "scale(1)" : "scale(1.04)",
+                transition:
+                  "opacity 1600ms ease-in-out, transform 6000ms ease-out",
+              }}
+            />
+          ))}
+        </div>
         {/* Ensō moon */}
         <div className="absolute top-[14%] right-[6%] md:right-[18%] w-[280px] h-[280px] md:w-[420px] md:h-[420px] enso opacity-60 pointer-events-none" />
         {/* Left fade overlay */}
@@ -54,7 +88,6 @@ export default function Hero() {
 
       <div className="relative z-10 max-w-[1400px] mx-auto px-6 md:px-10 grid grid-cols-12 gap-6 pt-12 md:pt-24 pb-32">
         <div className="col-span-12 md:col-span-7 lg:col-span-6 fade-up">
-          {/* Tag */}
           <div className="flex items-center gap-4 mb-10">
             <span className="h-px w-10 bg-[#D4AF37]/60" />
             <span className="text-[10px] tracking-[0.4em] uppercase text-[#D4AF37] font-mono">
@@ -96,7 +129,6 @@ export default function Hero() {
             </button>
           </div>
 
-          {/* Stats strip */}
           <div className="mt-16 grid grid-cols-3 max-w-md gap-6">
             {[
               { k: "Supply", v: "TBA" },
@@ -112,6 +144,21 @@ export default function Hero() {
             ))}
           </div>
         </div>
+      </div>
+
+      {/* Slide indicators */}
+      <div className="absolute bottom-24 right-8 md:right-16 z-10 hidden md:flex items-center gap-2">
+        {HERO_IMAGES.map((_, i) => (
+          <button
+            key={i}
+            data-testid={`hero-indicator-${i}`}
+            onClick={() => setIdx(i)}
+            aria-label={`Show Neko ${i + 1}`}
+            className={`h-px transition-all duration-500 ${
+              i === idx ? "w-10 bg-[#EF4444]" : "w-5 bg-white/20 hover:bg-white/40"
+            }`}
+          />
+        ))}
       </div>
 
       {/* Scroll hint */}

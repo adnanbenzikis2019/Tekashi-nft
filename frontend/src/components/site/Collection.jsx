@@ -8,16 +8,22 @@ const NEKO_SHINOBI =
   "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/17yq1n7h_561c5b20-0cf3-4f1d-94a2-477fea8da46e.png";
 const NEKO_RONIN =
   "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/nhvt54z7_5dbe968f-f3a5-4843-b6be-6dfa937936cd.png";
+const NEKO_MUJIHI =
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/c86i0s4x_2825c785-45af-4569-b66e-721a245aff07.png";
+const NEKO_SAKURA =
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/eg5cz3bt_85b1ffe0-db82-4feb-8455-6db5cd448a92.png";
+const NEKO_YUREI =
+  "https://customer-assets.emergentagent.com/job_kage-inspire/artifacts/hqd1c11o_3ebec5c7-c07c-4449-a6ef-d60c9f0f6570.png";
 
 const cards = [
   { id: "001", name: "Tsukimi", rarity: "Legendary", kanji: "暗", img: HERO_IMG },
   { id: "002", name: "Hanzō", rarity: "Mythic", kanji: "侍", img: NEKO_SAMURAI },
   { id: "003", name: "Yami", rarity: "Legendary", kanji: "忍", img: NEKO_SHINOBI },
   { id: "004", name: "Rōnin", rarity: "Epic", kanji: "浪", img: NEKO_RONIN },
-  { id: "005", name: "—", rarity: "Rare", kanji: "謎" },
-  { id: "006", name: "—", rarity: "Epic", kanji: "謎" },
-  { id: "007", name: "—", rarity: "Rare", kanji: "謎" },
-  { id: "008", name: "—", rarity: "Common", kanji: "謎" },
+  { id: "005", name: "Mujihi", rarity: "Mythic", kanji: "慈", img: NEKO_MUJIHI },
+  { id: "006", name: "Sakura", rarity: "Legendary", kanji: "武", img: NEKO_SAKURA },
+  { id: "007", name: "Yūrei", rarity: "Mythic", kanji: "幽", img: NEKO_YUREI },
+  { id: "008", name: "—", rarity: "Rare", kanji: "謎" },
 ];
 
 function RarityTag({ rarity }) {
