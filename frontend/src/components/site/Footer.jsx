@@ -16,8 +16,8 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-[#A09BAC] max-w-md leading-relaxed">
-              A clan of 8,888 shadow-bound felines. Forged in ink, sealed in
-              silence, reborn on Ethereum.
+              A clan of shadow-bound felines. Forged in ink, sealed in silence,
+              reborn on Ethereum.
             </p>
             <div className="mt-8 flex items-center gap-5">
               <a href="#" data-testid="footer-twitter" className="text-[#A09BAC] hover:text-[#9F7AEA] transition-colors" aria-label="Twitter">

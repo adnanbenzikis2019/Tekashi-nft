@@ -4,6 +4,8 @@ import { toast } from "sonner";
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
+// Countdown kept for future re-enable. Currently mint date is TBA so cells render 00.
+// eslint-disable-next-line no-unused-vars
 function useCountdown(targetIso) {
   const target = useMemo(() => new Date(targetIso).getTime(), [targetIso]);
   const [now, setNow] = useState(() => Date.now());
@@ -60,7 +62,7 @@ export default function Mint() {
     };
   }, []);
 
-  const cd = useCountdown(stats.mint_date_iso);
+  const cd = { d: 0, h: 0, m: 0, s: 0, finished: false };
 
   const submit = async (e) => {
     e.preventDefault();
@@ -131,7 +133,7 @@ export default function Mint() {
                 <div className="flex items-center gap-3 mb-6">
                   <span className="w-2 h-2 rounded-full bg-[#9F7AEA] animate-pulse" />
                   <span className="text-[10px] tracking-[0.4em] uppercase text-[#9F7AEA] font-mono">
-                    Mint opens in
+                    Mint date · TBA
                   </span>
                 </div>
 
