@@ -1,0 +1,115 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Jewel & Luxury) - Edo Noir",
+  "colors": {
+    "background": {
+      "base": "#050208",
+      "surface": "#0a0612",
+      "surface_elevated": "#0e0a18"
+    },
+    "primary": {
+      "default": "#6B46C1",
+      "glow": "#9F7AEA"
+    },
+    "accent": {
+      "gold": "#D4AF37",
+      "brass": "#B59535"
+    },
+    "text": {
+      "primary": "#F9F6F0",
+      "secondary": "#A09BAC",
+      "muted": "#4B455C"
+    },
+    "borders": {
+      "subtle": "rgba(160, 155, 172, 0.15)",
+      "active": "rgba(159, 122, 234, 0.4)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Cormorant Garamond",
+      "body": "Manrope",
+      "mono": "JetBrains Mono"
+    },
+    "setup_commands": [
+      "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Manrope:wght@300;400;600&family=JetBrains+Mono:wght@100..800&display=swap');"
+    ],
+    "rules": {
+      "h1": "text-5xl md:text-7xl font-light tracking-tighter uppercase",
+      "h2": "text-4xl md:text-5xl font-light tracking-tight",
+      "h3": "text-2xl md:text-3xl font-light",
+      "body": "text-base leading-relaxed tracking-wide font-light text-[#F9F6F0]",
+      "kanji_watermark": "text-[10vw] font-black opacity-5 text-white/5 pointer-events-none"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Generous spacing. p-8, p-12, p-24. Sections must have minimum py-24 or py-32.",
+    "grid_system": "Bento-style or Asymmetric. Avoid standard 3-column bootstrap symmetry. Utilize genkō yōshi inspired grid alignment.",
+    "border_radius": "Sharp edges. rounded-none for most elements. Max rounded-sm for tags or utility buttons.",
+    "surfaces": "No glassmorphism for content. Solid ink-black backgrounds. Use 1px sharp borders with inner glows for depth."
+  },
+  "motion_and_interactions": {
+    "hover_states": "Elements should lift slightly (-translate-y-1) and cast a subtle purple ambient shadow (shadow-[0_0_20px_rgba(159,122,234,0.15)]).",
+    "animations": "Slow, smooth transitions. transition-all duration-500 ease-out.",
+    "scroll": "Use framer-motion for fade-up and subtle parallax on scroll to create cinematic depth."
+  },
+  "components": {
+    "hero": {
+      "layout": "Grid-cols-1 md:grid-cols-12. Text spans left 6 cols with z-10 overlap. Image spans right 7 cols.",
+      "background": "Pure base black #050208. Add a gradient overlay (bg-gradient-to-r from-[#050208] via-[#050208]/80 to-transparent) to seamlessly blend the artwork.",
+      "typography": "Vertical text for Japanese kanji ('暗殺者') running down the side."
+    },
+    "nft_gallery": {
+      "layout": "Asymmetric masonry or flex gap-6 horizontal scroll. Cards are aspect-[9/16] (vertical katana blade ratio).",
+      "locked_card_style": "bg-[#0a0612] border border-[#A09BAC]/20 flex flex-col items-center justify-center hover:border-[#D4AF37]/50 transition-colors group.",
+      "locked_card_content": "Center content: A glowing purple '?' icon or Japanese character '謎' (Mystery). No generic AI placeholder images.",
+      "tags": "Small pill, uppercase, text-[10px] tracking-[0.2em] text-[#D4AF37] border border-[#D4AF37]/30 px-3 py-1."
+    },
+    "roadmap": {
+      "layout": "Vertical timeline. The center line is a 1px vertical div with bg-gradient-to-b from-[#6B46C1] to-[#050208].",
+      "nodes": "Sharp diamonds (rotate-45) colored in Gold.",
+      "content": "Alternating left/right text alignment. Deep storytelling copy with Cormorant Garamond."
+    },
+    "team": {
+      "layout": "Grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8",
+      "card_style": "Pure black bg, 1px top border only (border-t border-[#6B46C1]/30). Large typography for the pseudonym, small gold text for role."
+    },
+    "mint_section": {
+      "style": "Bordered container (border border-[#A09BAC]/20) p-12 relative overflow-hidden. Ambient purple glow in the corners.",
+      "countdown": "Use JetBrains Mono font for numbers. Flex row, gap-4.",
+      "button": "bg-transparent border border-[#9F7AEA] text-[#9F7AEA] hover:bg-[#9F7AEA] hover:text-[#050208] px-8 py-4 uppercase tracking-[0.2em] text-sm transition-all"
+    }
+  },
+  "media": {
+    "images": {
+      "hero_artwork": {
+        "url": "https://customer-assets.emergentagent.com/job_1191087c-b054-4efe-aa2b-502e68e4d8fe/artifacts/xbw8xivj_179c687d-a660-49f1-9333-4318faa29798.png",
+        "description": "Primary KAGE NEKO samurai/ninja cat. Use in hero section, bleeding off the right side.",
+        "category": "hero"
+      },
+      "background_texture_1": {
+        "url": "https://images.unsplash.com/photo-1771893355190-8acc15eb7897?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxkYXJrJTIwamFwYW5lc2UlMjB0b3JpaSUyMGdhdGUlMjBuaWdodHxlbnwwfHx8fDE3Nzg2ODE4MjJ8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Moonlit path with red torii gate. Use heavily darkened (opacity-20, mix-blend-luminosity) for the About or Footer section background.",
+        "category": "background"
+      },
+      "ethereal_smoke": {
+        "url": "https://images.unsplash.com/photo-1621791554700-35b52803f596?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwxfHxibGFjayUyMGluayUyMHNwbGFzaCUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3ODY4MTgyMnww&ixlib=rb-4.1.0&q=85",
+        "description": "White/blue smoke texture. Tint it purple via CSS (mix-blend-color or overlay) to create mist effects behind the team cards or roadmap.",
+        "category": "texture"
+      }
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "instructions": "Use standard Lucide icons but scale them up slightly and apply the #D4AF37 (Gold) or #9F7AEA (Purple) color. Use slim stroke-width (1 or 1.5) for elegance."
+  },
+  "instructions_to_main_agent": [
+    "Strictly adhere to the dark theme background colors (#050208). NO white backgrounds.",
+    "Do not use generic Shadcn Cards for the marketing layout. Build custom divs with sharp borders.",
+    "The NFT Collection placeholders MUST be built using CSS + Typography, not random external placeholder images. Use vertical rectangles (aspect-[9/16]) with a dark bg, subtle border, and a glowing text symbol inside to indicate 'Locked' or 'Unknown'.",
+    "Add 'data-testid' to all interactive elements (buttons, nav links, waitlist input, mint forms).",
+    "In the CSS, define a '.noise-overlay' utility using a repeating linear gradient or small base64 noise SVG to apply to section backgrounds to kill the 'digital flatness'.",
+    "Avoid using typical Web3 gradients (pink to blue). Stick to pure ink black with sharp purple/gold highlights.",
+    "For typography, use Cormorant Garamond for all H1/H2/H3. Do NOT use Inter for headings."
+  ]
+}
