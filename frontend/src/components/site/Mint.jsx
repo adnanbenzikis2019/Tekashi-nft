@@ -37,11 +37,11 @@ function Cell({ value, label, testid }) {
 
 export default function Mint() {
   const [stats, setStats] = useState({
-    total_supply: 8888,
+    total_supply: "TBA",
     minted: 0,
-    price_eth: 0.08,
-    max_per_wallet: 5,
-    mint_date_iso: "2026-04-08T20:00:00Z",
+    price_label: "OG · Free · Earn $NEKO",
+    max_per_wallet: "TBA",
+    mint_date_iso: "2026-09-21T20:00:00Z",
     chain: "Ethereum",
   });
   const [email, setEmail] = useState("");
@@ -101,8 +101,9 @@ export default function Mint() {
 
             <div className="mt-10 space-y-5">
               {[
-                ["Supply", stats.total_supply.toLocaleString()],
-                ["Price", `${stats.price_eth} Ξ`],
+                ["Supply", stats.total_supply],
+                ["OG Price", "Free"],
+                ["Reward", "Earn $NEKO"],
                 ["Max / Wallet", stats.max_per_wallet],
                 ["Chain", stats.chain],
               ].map(([k, v]) => (

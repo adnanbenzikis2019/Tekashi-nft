@@ -31,11 +31,10 @@ export default function About() {
           </p>
           <p className="text-base md:text-lg text-[#A09BAC] leading-relaxed font-light">
             They were the <span className="text-[#F9F6F0]">Kage Neko</span> — the
-            Shadow Cats. Eight thousand eight hundred and eighty-eight feline
-            warriors sworn to no shōgun, bound only to the moon and to each
-            other. For centuries their names were carved into wooden tags and
-            then burned. Tonight, those names return — etched instead onto an
-            immutable ledger.
+            Shadow Cats. A clan of feline warriors sworn to no shōgun, bound only
+            to the moon and to each other. For centuries their names were carved
+            into wooden tags and then burned. Tonight, those names return —
+            etched instead onto an immutable ledger.
           </p>
 
           <div className="brush my-12" />

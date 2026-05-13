@@ -44,17 +44,17 @@ export default function Collection() {
               002 / Collection
             </div>
             <h2 className="font-display text-5xl md:text-7xl font-light leading-[1] text-[#F9F6F0]">
-              Eight thousand
+              Supply
               <br />
-              <span className="italic text-[#9F7AEA]">eight hundred</span>
+              <span className="italic text-[#9F7AEA]">to be</span>
               <br />
-              eighty-eight.
+              announced.
             </h2>
           </div>
           <p className="md:max-w-sm text-[#A09BAC] leading-relaxed">
             Each Neko is hand-inked, then forged into a one-of-one on Ethereum.
-            Only one has stepped from the shadow. The rest sleep, awaiting the
-            full moon.
+            OG mint is free — and every OG earns $NEKO. Final clan size will be
+            revealed on the night of the full moon.
           </p>
         </div>
 

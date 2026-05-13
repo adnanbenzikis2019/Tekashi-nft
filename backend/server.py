@@ -55,10 +55,10 @@ class WaitlistResponse(BaseModel):
 
 
 class MintStats(BaseModel):
-    total_supply: int
+    total_supply: str
     minted: int
-    price_eth: float
-    max_per_wallet: int
+    price_label: str
+    max_per_wallet: str
     mint_date_iso: str
     chain: str
 
@@ -116,10 +116,10 @@ async def waitlist_count():
 async def mint_stats():
     # Static, deterministic stats for the landing page. No on-chain calls.
     return MintStats(
-        total_supply=8888,
+        total_supply="TBA",
         minted=0,
-        price_eth=0.08,
-        max_per_wallet=5,
+        price_label="OG · Free · Earn $NEKO",
+        max_per_wallet="TBA",
         mint_date_iso="2026-09-21T20:00:00Z",
         chain="Ethereum",
     )

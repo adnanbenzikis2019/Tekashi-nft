@@ -58,7 +58,7 @@ export default function Hero() {
           <div className="flex items-center gap-4 mb-10">
             <span className="h-px w-10 bg-[#D4AF37]/60" />
             <span className="text-[10px] tracking-[0.4em] uppercase text-[#D4AF37] font-mono">
-              Genesis · Ethereum · 8,888
+              Genesis · Ethereum · Supply TBA
             </span>
           </div>
 
@@ -69,7 +69,7 @@ export default function Hero() {
           </h1>
 
           <p className="mt-10 max-w-xl text-[#A09BAC] text-base md:text-lg leading-relaxed font-light">
-            A clan of <span className="text-[#F9F6F0]">8,888 shadow-bound felines</span>{" "}
+            A clan of <span className="text-[#F9F6F0]">shadow-bound felines</span>{" "}
             walking the moonlit edge between Edo legend and on-chain immortality.
             Forged in ink. Sealed in silence. Reborn on Ethereum.
           </p>
@@ -99,8 +99,8 @@ export default function Hero() {
           {/* Stats strip */}
           <div className="mt-16 grid grid-cols-3 max-w-md gap-6">
             {[
-              { k: "Supply", v: "8,888" },
-              { k: "Price", v: "0.08 Ξ" },
+              { k: "Supply", v: "TBA" },
+              { k: "OG Mint", v: "Free" },
               { k: "Chain", v: "Ethereum" },
             ].map((s) => (
               <div key={s.k} className="border-t border-white/10 pt-4">

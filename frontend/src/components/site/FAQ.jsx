@@ -8,27 +8,23 @@ import {
 const items = [
   {
     q: "What is KAGE NEKO?",
-    a: "KAGE NEKO is a collection of 8,888 hand-inked shadow cat warriors minted on the Ethereum blockchain. Every Neko carries unique traits drawn from Edo-period mythology, samurai lore, and the silence between heartbeats.",
+    a: "KAGE NEKO is a collection of hand-inked shadow cat warriors minted on the Ethereum blockchain. Every Neko carries unique traits drawn from Edo-period mythology, samurai lore, and the silence between heartbeats.",
   },
   {
     q: "When does mint open?",
-    a: "Mint opens on the next recorded full moon — date is locked in the countdown above. Whitelist members enter first, followed by a public phase if supply remains.",
+    a: "Mint opens on the next recorded full moon — date is locked in the countdown above. OG holders enter first, followed by a public phase if supply remains.",
   },
   {
     q: "How much is a Neko?",
-    a: "0.08 Ξ on Ethereum mainnet. No hidden fees. The price is the price. Max 5 per wallet to keep the clan distributed.",
+    a: "OG mint is FREE. Every OG Neko earns $NEKO — the in-clan token paid out simply for holding. No gas wars. No hidden fees. Final supply will be announced before the moon turns full.",
   },
   {
     q: "How were the Nekos made?",
-    a: "Each piece was hand-painted in a traditional ink-on-paper style by our lead artist Sumi, then assembled into 8,888 unique combinations. No AI generation. No copy-paste.",
+    a: "Each piece was hand-painted in a traditional ink-on-paper style by our lead artist Sumi, then assembled into unique combinations. No AI generation. No copy-paste.",
   },
   {
     q: "What can I do with my Neko?",
-    a: "After reveal, you may stake your Neko at the moonlit shrine to earn $KAGE. You also receive full commercial rights to your character and entry to the private clan Discord.",
-  },
-  {
-    q: "Is this a rug?",
-    a: "The contract is audited. Founders are doxxed to the auditors. Treasury is multi-sig with 3-of-4 signers. Walk softly — but walk with us.",
+    a: "Holding an OG Neko earns you $NEKO automatically. After reveal you may stake at the moonlit shrine for boosted yield, gain full commercial rights to your character, and enter the private clan Discord.",
   },
 ];
 
