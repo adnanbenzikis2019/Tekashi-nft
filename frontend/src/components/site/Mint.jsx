@@ -152,12 +152,12 @@ export default function Mint() {
                   </button>
                   <form
                     onSubmit={submit}
+                    noValidate
                     className="flex-1 flex items-stretch border border-white/15 focus-within:border-[#9F7AEA]/60 transition-colors"
                   >
                     <input
                       data-testid="waitlist-email-input"
                       type="email"
-                      required
                       placeholder="enter the shadow ledger — your@email"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}

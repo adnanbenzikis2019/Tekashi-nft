@@ -120,7 +120,7 @@ async def mint_stats():
         minted=0,
         price_eth=0.08,
         max_per_wallet=5,
-        mint_date_iso="2026-04-08T20:00:00Z",
+        mint_date_iso="2026-09-21T20:00:00Z",
         chain="Ethereum",
     )
 
